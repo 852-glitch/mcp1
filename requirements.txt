@@ -1,0 +1,7 @@
+# Server runtime — these go into the Docker image
+fastmcp>=2.0.0,<3.0.0
+uvicorn>=0.30.0
+starlette>=0.37.0
+
+# Local dev / testing only (not needed on Fly)
+# anthropic>=0.24.0

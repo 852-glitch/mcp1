@@ -1,0 +1,15 @@
+.env
+.env.*
+.git/
+.gitignore
+__pycache__/
+*.pyc
+.venv/
+venv/
+tests/
+README.md
+DEPLOY.md
+.vscode/
+.idea/
+.DS_Store
+*.log
